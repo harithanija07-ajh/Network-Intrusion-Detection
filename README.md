@@ -36,11 +36,6 @@ Each model ends with Dropout(0.3) and Dense(1, sigmoid). Training: Adam (lr 0.00
 
 Stacked GRU, attack class: precision 0.968, recall 0.914.
 
-<p align="center">
-  <img src="images/confusion_matrix_stacked_gru.png" width="420">
-  <img src="images/roc_stacked_gru.png" width="420">
-</p>
-
 ## Limitations
 - Binary classification only; attack categories are not predicted
 - Single run, no fixed random seed for model training, so small differences between models are within run-to-run variation
